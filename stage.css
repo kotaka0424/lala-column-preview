@@ -1,0 +1,12 @@
+/* 本番の column.css に未反映の変更（プレビュー専用） */
+/* 本文中の強調はピンクの太字。見出し代わりの太字（段落の先頭が太字で、直後に改行）と箇条書きの太字は茶色のまま */
+.column-body strong {
+  font-weight: 700;
+  color: #D6577A;
+}
+
+.column-body li strong,
+.column-body p > strong:first-child:has(+ br) {
+  font-weight: 600;
+  color: var(--color-primary);
+}
