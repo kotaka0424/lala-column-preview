@@ -1,0 +1,82 @@
+/* コラム本文の強調（strong）色の見本  2026-12-04 */
+.sample-intro {
+  padding: var(--spacing-lg) 0 var(--spacing-sm);
+}
+
+.sample-intro h1 {
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: var(--spacing-sm);
+}
+
+.sample-intro p {
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-loose);
+}
+
+.sample-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: var(--spacing-sm);
+}
+
+.sample-nav a {
+  padding: 6px 14px;
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-full);
+  color: var(--color-primary);
+  font-size: var(--font-size-sm);
+  text-decoration: none;
+}
+
+.sample-option {
+  padding: var(--spacing-xl) 0;
+  border-top: 8px solid var(--color-bg-light);
+  scroll-margin-top: 70px;
+}
+
+.sample-option__label {
+  margin-bottom: 4px;
+  color: var(--color-text);
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+}
+
+.sample-option__spec {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: var(--spacing-md);
+  color: var(--color-text-light);
+  font-size: var(--font-size-ss);
+}
+
+.sample-chip {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+}
+
+/* 現在（茶色） */
+.sample-current .sample-chip { background-color: #6B4F3C; }
+
+/* 案A：ローズピンク（落ち着いた色・読みやすさ優先） */
+.sample-a .sample-chip { background-color: #B94F6E; }
+.sample-a.column-body strong,
+.sample-a .column-body strong { color: #B94F6E; font-weight: 700; }
+
+/* 案B：明るめのピンク（華やかさ優先） */
+.sample-b .sample-chip { background-color: #D6577A; }
+.sample-b .column-body strong { color: #D6577A; font-weight: 700; }
+
+/* 案C：ローズピンク＋サービスページと同じピンクのマーカー */
+.sample-c .sample-chip { background-color: #B94F6E; }
+.sample-c .column-body strong {
+  color: #B94F6E;
+  font-weight: 700;
+  background: linear-gradient(180deg, transparent 62%, rgba(255, 105, 180, 0.22) 62%);
+  padding: 0 2px;
+}
